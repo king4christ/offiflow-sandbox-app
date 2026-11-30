@@ -20,11 +20,16 @@ Check the file before you install it. Its SHA-256 must be this one, every charac
 8ce461b5b908eaf156fc6ebea98266152fd5d5199bb05daf92d972a430846243
 ```
 
-On a computer:
+On a computer, on macOS or Linux:
 
 ```
-shasum -a 256 OffiFlow-Sandbox.apk            # macOS or Linux
-certutil -hashfile OffiFlow-Sandbox.apk SHA256  # Windows
+shasum -a 256 OffiFlow-Sandbox.apk
+```
+
+On Windows:
+
+```
+certutil -hashfile OffiFlow-Sandbox.apk SHA256
 ```
 
 On the phone, some file manager apps show a file's SHA-256 in its details. The challenge page on offiflow.com shows the same SHA-256. If yours is different, don't install the file: tell security@offiflow.com.
