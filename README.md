@@ -10,6 +10,8 @@ Read them before you start: **https://offiflow.com/security-challenge**
 
 Test only on the sandbox, with sandbox accounts you created. Testing the live service, or anyone else's real account, isn't allowed and won't be paid.
 
+**Sign up first** with [this short form](https://docs.google.com/forms/d/e/1FAIpQLSfWxVlYkgChqcQPDyROAqOknMXISM-zPGsctaMm1ppgRZzreQ/viewform): it lets us match your sandbox accounts to you and reach you about your reports. We read every report, but rewards are paid only to people who've signed up.
+
 ## Get the app
 
 OffiFlow Sandbox 1.0.0 (build 11): [OffiFlow-Sandbox.apk](https://github.com/king4christ/offiflow-sandbox-app/releases/download/sandbox-1.0.0-build11/OffiFlow-Sandbox.apk), from [this release](https://github.com/king4christ/offiflow-sandbox-app/releases/tag/sandbox-1.0.0-build11).
@@ -49,4 +51,4 @@ Use any Nigerian mobile number and the code `000000`. No text message is sent.
 
 ## Report a bug
 
-Email **security@offiflow.com**, one bug per email, with the subject "Security Challenge:" and a short title. What to send, and what happens next, is on https://offiflow.com/security-challenge.
+Sign up first with [this short form](https://docs.google.com/forms/d/e/1FAIpQLSfWxVlYkgChqcQPDyROAqOknMXISM-zPGsctaMm1ppgRZzreQ/viewform) if you haven't: rewards are paid only to people who've signed up. Then email **security@offiflow.com** from the address you signed up with, one bug per email, with the subject "Security Challenge:" and a short title. What to send, and what happens next, is on https://offiflow.com/security-challenge.
